@@ -1,0 +1,4 @@
+com\klef\fsad\exam\course\CourseDAO.class
+com\klef\fsad\exam\course\HibernateUtil.class
+com\klef\fsad\exam\course\Course.class
+com\klef\fsad\exam\course\App.class
